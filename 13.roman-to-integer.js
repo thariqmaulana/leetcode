@@ -11,7 +11,7 @@ var romanToInt = function (s) {
     */
    let value = 0;
    const sValuePerWordFromSecondSymbol = [];
-   let symbolValue = {
+   const symbolValue = {
       M: 1000,
       D: 500,
       C: 100,
